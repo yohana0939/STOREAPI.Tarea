@@ -1,6 +1,10 @@
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using STOREAPI.Application.DTO;
+//Name of student: Yohana Montero Sanchez
+//ID: 2025-0939
+//Seccion: Saturdays 9am a 1
+// Homewook 4
 
 namespace STOREAPI.Application.Interfaces
 {
